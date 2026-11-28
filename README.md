@@ -6,6 +6,9 @@
 
 **▶ Live demo: [adham-abdalla.github.io/northfield-erp](https://adham-abdalla.github.io/northfield-erp/)**
 
+![Northfield ERP dashboard: sales, margin, receivables and reorder suggestions](docs/img/demo.webp)
+<sub>Screenshot of the live demo (dashboard view).</sub>
+
 A working **ERP order-to-cash** prototype modelled on **Microsoft Dynamics 365 Business Central**, with the documents an implementation team produces: requirements, a fit-gap analysis, a configuration workbook, and a full test plan with results.
 
 The client, *Northfield Office Supply*, is a fictional wholesale distributor that re-types orders between spreadsheets, sells items it doesn't have in stock, and finds overdue invoices too late.
